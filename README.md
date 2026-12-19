@@ -67,7 +67,6 @@ All tests use a 5% significance level.
 ```
 .
 ├── Home_Loan_Approval_Case_Study.ipynb   # full analysis with outputs
-├── updated_loan.csv                      # feature set produced by the notebook
 └── README.md
 ```
 
